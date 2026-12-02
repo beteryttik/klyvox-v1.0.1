@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.klyvox.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerWorldMixin"
+  ],
+  "client": [
+    "MouseMixin",
+    "KeyboardMixin",
+    "ParticleLevelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
